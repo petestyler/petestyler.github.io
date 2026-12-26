@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ru.petrsmirnov.training",
+      "sha256_cert_fingerprints": [
+        "23:13:AC:60:8C:43:14:2A:A3:5C:0C:96:EB:E4:28:64:29:FF:40:F4:EE:79:FB:A6:CA:59:E8:67:AE:38:68:F1"
+      ]
+    }
+  }
+]

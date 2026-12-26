@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru" data-release="10"><head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; base-uri 'none'; object-src 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111416">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Мацеста">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Домашние тренировки от 5 до 30 минут с личной историей подходов.">
+<title>Мацеста</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple.png">
+<link rel="icon" href="/favicon.svg">
+<link rel="preload" as="image" href="/coast.webp">
+<link rel="preload" as="font" type="font/woff2" href="/Regular.woff2" crossorigin>
+<link rel="stylesheet" href="/releases/v10/style.css">
+<script type="module" src="/releases/v10/main.mjs"></script></head>
+<body><div id="curtain"></div>
+<div id="app">
+<header><div class="bar"><div class="word">Мацеста</div>
+<button type="button" id="menu" aria-label="Дневник и настройки"><i></i><i></i></button></div>
+<div class="hero"><div id="helpflash" role="status"></div><div id="date"></div><div class="duration"><span id="minutes">15</span><span id="fog" aria-hidden="true">15</span><span class="unit">мин</span></div></div>
+<div class="times" role="group" aria-label="Продолжительность в минутах"><div id="slider"></div></div></header>
+<main><div id="notice" role="status"></div><div id="active"></div><div id="plan"></div></main>
+<noscript>Для ведения дневника включите JavaScript в браузере.</noscript>
+</div><dialog id="sheet"></dialog><div id="snack" role="status" hidden></div>
+<template id="theme-control"><button type="button" id="theme" aria-label="Сменить тему"><span></span>
+<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+<svg viewBox="0 0 24 24"><path d="M21 14A9.3 9.3 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg></button></template>
+</body></html>
