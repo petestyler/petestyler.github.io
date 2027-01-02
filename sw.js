@@ -1,4 +1,4 @@
-const name='matsesta-pages-v12';
+const name='matsesta-pages-v13';
 const release=name.split('-v')[1];
 const pages=['/','/?profile=coral','/?profile=lime'];
 const files=['/lime.webmanifest','/coral.webmanifest','/coast.webp','/Regular.woff2','/DemiBold.woff2','/Light.woff2','/favicon.svg','/manifest.webmanifest','/apple.png','/icon-192.png','/icon-512.png',
