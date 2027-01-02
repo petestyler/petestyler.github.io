@@ -1,8 +1,8 @@
-const name='matsesta-pages-v10';
+const name='matsesta-pages-v12';
 const release=name.split('-v')[1];
 const pages=['/','/?profile=coral','/?profile=lime'];
 const files=['/lime.webmanifest','/coral.webmanifest','/coast.webp','/Regular.woff2','/DemiBold.woff2','/Light.woff2','/favicon.svg','/manifest.webmanifest','/apple.png','/icon-192.png','/icon-512.png',
-  ...['style.css','main.mjs','plan.mjs','storage.mjs'].map(x=>'/releases/v'+release+'/'+x)];
+  ...['style.css','main.mjs','plan.mjs','storage.mjs','sheet.mjs','gym.mjs','club.mjs'].map(x=>'/releases/v'+release+'/'+x)];
 const pageKey=url=>{
   const profile=url.searchParams.get('profile');
   return profile==='coral'||profile==='lime'?'/?profile='+profile:'/';
